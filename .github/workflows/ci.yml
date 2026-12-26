@@ -44,6 +44,6 @@ jobs:
       - name: Merge Dependabot pull request
         uses: fastify/github-action-merge-dependabot@v3
         with:
-          github-token: ${{ secrets.AUTO_MERGE_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           target: minor
           merge-method: merge
