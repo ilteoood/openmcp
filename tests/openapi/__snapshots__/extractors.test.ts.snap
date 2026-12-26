@@ -5,112 +5,43 @@ exports[`extractors > basePathItemExtractor > can correctly return base path ite
   "method": "post",
   "name": "pets-location",
   "parameters": ZodObject {
-    "_cached": null,
-    "_def": {
-      "catchall": ZodNever {
-        "_def": {
-          "typeName": "ZodNever",
+    "def": {
+      "shape": {
+        "cookie": ZodVoid {
+          "def": {
+            "type": "void",
+          },
+          "type": "void",
         },
-        "and": [Function],
-        "array": [Function],
-        "brand": [Function],
-        "catch": [Function],
-        "default": [Function],
-        "describe": [Function],
-        "isNullable": [Function],
-        "isOptional": [Function],
-        "nullable": [Function],
-        "nullish": [Function],
-        "optional": [Function],
-        "or": [Function],
-        "parse": [Function],
-        "parseAsync": [Function],
-        "pipe": [Function],
-        "promise": [Function],
-        "readonly": [Function],
-        "refine": [Function],
-        "refinement": [Function],
-        "safeParse": [Function],
-        "safeParseAsync": [Function],
-        "spa": [Function],
-        "superRefine": [Function],
-        "transform": [Function],
-        "~standard": {
-          "validate": [Function],
-          "vendor": "zod",
-          "version": 1,
+        "header": ZodVoid {
+          "def": {
+            "type": "void",
+          },
+          "type": "void",
+        },
+        "path": ZodVoid {
+          "def": {
+            "type": "void",
+          },
+          "type": "void",
+        },
+        "query": ZodVoid {
+          "def": {
+            "type": "void",
+          },
+          "type": "void",
         },
       },
-      "shape": [Function],
-      "typeName": "ZodObject",
-      "unknownKeys": "strip",
+      "type": "object",
     },
-    "and": [Function],
-    "array": [Function],
-    "augment": [Function],
-    "brand": [Function],
-    "catch": [Function],
-    "default": [Function],
-    "describe": [Function],
-    "isNullable": [Function],
-    "isOptional": [Function],
-    "nonstrict": [Function],
-    "nullable": [Function],
-    "nullish": [Function],
-    "optional": [Function],
-    "or": [Function],
-    "parse": [Function],
-    "parseAsync": [Function],
-    "pipe": [Function],
-    "promise": [Function],
-    "readonly": [Function],
-    "refine": [Function],
-    "refinement": [Function],
-    "safeParse": [Function],
-    "safeParseAsync": [Function],
-    "spa": [Function],
-    "superRefine": [Function],
-    "transform": [Function],
-    "~standard": {
-      "validate": [Function],
-      "vendor": "zod",
-      "version": 1,
-    },
+    "type": "object",
   },
   "path": "/pets/location",
   "request": ZodVoid {
-    "_def": {
-      "typeName": "ZodVoid",
+    "def": {
+      "type": "void",
     },
-    "and": [Function],
-    "array": [Function],
-    "brand": [Function],
-    "catch": [Function],
-    "default": [Function],
-    "describe": [Function],
-    "isNullable": [Function],
-    "isOptional": [Function],
-    "nullable": [Function],
-    "nullish": [Function],
-    "optional": [Function],
-    "or": [Function],
-    "parse": [Function],
-    "parseAsync": [Function],
-    "pipe": [Function],
-    "promise": [Function],
-    "readonly": [Function],
-    "refine": [Function],
-    "refinement": [Function],
-    "safeParse": [Function],
-    "safeParseAsync": [Function],
-    "spa": [Function],
-    "superRefine": [Function],
-    "transform": [Function],
-    "~standard": {
-      "validate": [Function],
-      "vendor": "zod",
-      "version": 1,
-    },
+    "type": "void",
   },
   "security": undefined,
 }
@@ -121,112 +52,384 @@ exports[`extractors > basePathItemExtractor > can correctly return base path ite
   "method": "post",
   "name": "updatePetWithForm",
   "parameters": ZodObject {
-    "_cached": null,
-    "_def": {
-      "catchall": ZodNever {
-        "_def": {
-          "typeName": "ZodNever",
+    "def": {
+      "shape": {
+        "cookie": ZodObject {
+          "def": {
+            "shape": {
+              "age": ZodOptional {
+                "def": {
+                  "innerType": ZodNumber {
+                    "def": {
+                      "checks": [
+                        $ZodCheckGreaterThan {},
+                        $ZodCheckLessThan {},
+                        ZodNumberFormat {
+                          "def": {
+                            "abort": false,
+                            "check": "number_format",
+                            "format": "safeint",
+                            "type": "number",
+                          },
+                          "isFinite": true,
+                          "type": "number",
+                        },
+                      ],
+                      "type": "number",
+                    },
+                    "isFinite": true,
+                    "optional": [Function],
+                    "type": "number",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "infos": ZodOptional {
+                "def": {
+                  "innerType": ZodObject {
+                    "def": {
+                      "shape": {
+                        "name": ZodOptional {
+                          "def": {
+                            "innerType": ZodOptional {
+                              "def": {
+                                "innerType": ZodString {
+                                  "def": {
+                                    "type": "string",
+                                  },
+                                  "optional": [Function],
+                                  "type": "string",
+                                },
+                                "type": "optional",
+                              },
+                              "optional": [Function],
+                              "type": "optional",
+                              "unwrap": [Function],
+                            },
+                            "type": "optional",
+                          },
+                          "type": "optional",
+                          "unwrap": [Function],
+                        },
+                      },
+                      "type": "object",
+                    },
+                    "optional": [Function],
+                    "type": "object",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "owners": ZodOptional {
+                "def": {
+                  "innerType": ZodArray {
+                    "def": {
+                      "element": ZodOptional {
+                        "def": {
+                          "innerType": ZodNumber {
+                            "def": {
+                              "checks": [
+                                ZodNumberFormat {
+                                  "def": {
+                                    "abort": false,
+                                    "check": "number_format",
+                                    "format": "safeint",
+                                    "type": "number",
+                                  },
+                                  "isFinite": true,
+                                  "type": "number",
+                                },
+                              ],
+                              "type": "number",
+                            },
+                            "isFinite": true,
+                            "optional": [Function],
+                            "type": "number",
+                          },
+                          "type": "optional",
+                        },
+                        "type": "optional",
+                        "unwrap": [Function],
+                      },
+                      "type": "array",
+                    },
+                    "element": ZodOptional {
+                      "def": {
+                        "innerType": ZodNumber {
+                          "def": {
+                            "checks": [
+                              ZodNumberFormat {
+                                "def": {
+                                  "abort": false,
+                                  "check": "number_format",
+                                  "format": "safeint",
+                                  "type": "number",
+                                },
+                                "isFinite": true,
+                                "type": "number",
+                              },
+                            ],
+                            "type": "number",
+                          },
+                          "isFinite": true,
+                          "optional": [Function],
+                          "type": "number",
+                        },
+                        "type": "optional",
+                      },
+                      "type": "optional",
+                      "unwrap": [Function],
+                    },
+                    "optional": [Function],
+                    "type": "array",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "weight": ZodOptional {
+                "def": {
+                  "innerType": ZodDefault {
+                    "def": {
+                      "defaultValue": 60,
+                      "innerType": ZodNumber {
+                        "def": {
+                          "checks": [],
+                          "type": "number",
+                        },
+                        "default": [Function],
+                        "isFinite": true,
+                        "type": "number",
+                      },
+                      "type": "default",
+                    },
+                    "optional": [Function],
+                    "removeDefault": [Function],
+                    "type": "default",
+                    "unwrap": [Function],
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+            },
+            "type": "object",
+          },
+          "type": "object",
         },
-        "and": [Function],
-        "array": [Function],
-        "brand": [Function],
-        "catch": [Function],
-        "default": [Function],
-        "describe": [Function],
-        "isNullable": [Function],
-        "isOptional": [Function],
-        "nullable": [Function],
-        "nullish": [Function],
-        "optional": [Function],
-        "or": [Function],
-        "parse": [Function],
-        "parseAsync": [Function],
-        "pipe": [Function],
-        "promise": [Function],
-        "readonly": [Function],
-        "refine": [Function],
-        "refinement": [Function],
-        "safeParse": [Function],
-        "safeParseAsync": [Function],
-        "spa": [Function],
-        "superRefine": [Function],
-        "transform": [Function],
-        "~standard": {
-          "validate": [Function],
-          "vendor": "zod",
-          "version": 1,
+        "header": ZodObject {
+          "def": {
+            "shape": {
+              "height": ZodOptional {
+                "def": {
+                  "innerType": ZodNumber {
+                    "def": {
+                      "checks": [],
+                      "type": "number",
+                    },
+                    "isFinite": true,
+                    "optional": [Function],
+                    "type": "number",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "isAlive": ZodOptional {
+                "def": {
+                  "innerType": ZodBoolean {
+                    "def": {
+                      "type": "boolean",
+                    },
+                    "optional": [Function],
+                    "type": "boolean",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "profilePicture": ZodOptional {
+                "def": {
+                  "innerType": ZodString {
+                    "def": {
+                      "checks": [
+                        $ZodCheckMinLength {},
+                        $ZodCheckMaxLength {},
+                      ],
+                      "type": "string",
+                    },
+                    "optional": [Function],
+                    "type": "string",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "unknown": ZodOptional {
+                "def": {
+                  "innerType": ZodAny {
+                    "def": {
+                      "type": "any",
+                    },
+                    "optional": [Function],
+                    "type": "any",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "width": ZodOptional {
+                "def": {
+                  "innerType": ZodNumber {
+                    "def": {
+                      "checks": [
+                        $ZodCheckGreaterThan {},
+                        $ZodCheckLessThan {},
+                      ],
+                      "type": "number",
+                    },
+                    "isFinite": true,
+                    "optional": [Function],
+                    "type": "number",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+            },
+            "type": "object",
+          },
+          "type": "object",
+        },
+        "path": ZodObject {
+          "def": {
+            "shape": {
+              "petId": ZodNumber {
+                "def": {
+                  "checks": [
+                    ZodNumberFormat {
+                      "def": {
+                        "abort": false,
+                        "check": "number_format",
+                        "format": "safeint",
+                        "type": "number",
+                      },
+                      "isFinite": true,
+                      "type": "number",
+                    },
+                  ],
+                  "type": "number",
+                },
+                "isFinite": true,
+                "type": "number",
+              },
+            },
+            "type": "object",
+          },
+          "type": "object",
+        },
+        "query": ZodObject {
+          "def": {
+            "shape": {
+              "age": ZodOptional {
+                "def": {
+                  "innerType": ZodNumber {
+                    "def": {
+                      "checks": [
+                        ZodNumberFormat {
+                          "def": {
+                            "abort": false,
+                            "check": "number_format",
+                            "format": "safeint",
+                            "type": "number",
+                          },
+                          "isFinite": true,
+                          "type": "number",
+                        },
+                      ],
+                      "type": "number",
+                    },
+                    "isFinite": true,
+                    "optional": [Function],
+                    "type": "number",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "name": ZodOptional {
+                "def": {
+                  "innerType": ZodString {
+                    "def": {
+                      "type": "string",
+                    },
+                    "optional": [Function],
+                    "type": "string",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+              "status": ZodOptional {
+                "def": {
+                  "innerType": ZodEnum {
+                    "def": {
+                      "entries": {
+                        "available": "available",
+                        "pending": "pending",
+                        "sold": "sold",
+                      },
+                      "type": "enum",
+                    },
+                    "enum": {
+                      "available": "available",
+                      "pending": "pending",
+                      "sold": "sold",
+                    },
+                    "exclude": [Function],
+                    "extract": [Function],
+                    "optional": [Function],
+                    "options": [
+                      "available",
+                      "pending",
+                      "sold",
+                    ],
+                    "type": "enum",
+                  },
+                  "type": "optional",
+                },
+                "type": "optional",
+                "unwrap": [Function],
+              },
+            },
+            "type": "object",
+          },
+          "type": "object",
         },
       },
-      "shape": [Function],
-      "typeName": "ZodObject",
-      "unknownKeys": "strip",
+      "type": "object",
     },
-    "and": [Function],
-    "array": [Function],
-    "augment": [Function],
-    "brand": [Function],
-    "catch": [Function],
-    "default": [Function],
-    "describe": [Function],
-    "isNullable": [Function],
-    "isOptional": [Function],
-    "nonstrict": [Function],
-    "nullable": [Function],
-    "nullish": [Function],
-    "optional": [Function],
-    "or": [Function],
-    "parse": [Function],
-    "parseAsync": [Function],
-    "pipe": [Function],
-    "promise": [Function],
-    "readonly": [Function],
-    "refine": [Function],
-    "refinement": [Function],
-    "safeParse": [Function],
-    "safeParseAsync": [Function],
-    "spa": [Function],
-    "superRefine": [Function],
-    "transform": [Function],
-    "~standard": {
-      "validate": [Function],
-      "vendor": "zod",
-      "version": 1,
-    },
+    "type": "object",
   },
   "path": "/pet/{petId}",
   "request": ZodVoid {
-    "_def": {
-      "typeName": "ZodVoid",
+    "def": {
+      "type": "void",
     },
-    "and": [Function],
-    "array": [Function],
-    "brand": [Function],
-    "catch": [Function],
-    "default": [Function],
-    "describe": [Function],
-    "isNullable": [Function],
-    "isOptional": [Function],
-    "nullable": [Function],
-    "nullish": [Function],
-    "optional": [Function],
-    "or": [Function],
-    "parse": [Function],
-    "parseAsync": [Function],
-    "pipe": [Function],
-    "promise": [Function],
-    "readonly": [Function],
-    "refine": [Function],
-    "refinement": [Function],
-    "safeParse": [Function],
-    "safeParseAsync": [Function],
-    "spa": [Function],
-    "superRefine": [Function],
-    "transform": [Function],
-    "~standard": {
-      "validate": [Function],
-      "vendor": "zod",
-      "version": 1,
-    },
+    "type": "void",
   },
   "security": [
     [
