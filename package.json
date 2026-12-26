@@ -20,7 +20,7 @@
 	"description": "",
 	"dependencies": {
 		"@apidevtools/swagger-parser": "^13.1.0",
-		"@modelcontextprotocol/sdk": "^1.11.2",
+		"@modelcontextprotocol/sdk": "^1.32.3",
 		"cookie-muncher": "^0.4.6",
 		"zod": "^4.6.7"
 	},
