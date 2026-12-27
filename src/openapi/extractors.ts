@@ -4,14 +4,13 @@ import {
 	createFromParameter,
 	createFromParameters,
 	createFromSchema,
-	oneOf,
 } from "../schema.js";
 import type {
 	ExtractedPath,
 	FormDataSchema,
-	ParamRequestObject,
 	ParameterObject,
 	ParametersWithRef,
+	ParamRequestObject,
 	PathItemObject,
 	RequestBodySchema,
 } from "../types.js";

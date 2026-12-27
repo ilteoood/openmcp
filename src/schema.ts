@@ -1,5 +1,5 @@
 import { type ZodRawShape, type ZodType, z } from "zod";
-import type { ParamRequestObject, ParameterObject } from "./types.js";
+import type { ParameterObject, ParamRequestObject } from "./types.js";
 
 type Schema = any;
 
